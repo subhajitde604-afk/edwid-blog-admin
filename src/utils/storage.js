@@ -1,0 +1,1 @@
+export function loadBlogs(){return []}; export function saveBlogs(x){localStorage.setItem('blogs',JSON.stringify(x))};
